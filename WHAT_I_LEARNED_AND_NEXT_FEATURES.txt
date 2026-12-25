@@ -1,0 +1,11 @@
+What I learned (5 lines):
+1. I learned to divide a program into reusable functions.
+2. I learned to read and write structured records with Python's CSV module.
+3. I practised validating dates, categories and numeric amounts.
+4. I learned to group expenses by category and calculate totals and averages.
+5. I understood how CSV file storage can preserve records between program runs.
+
+Three future features:
+1. Add edit and delete options for existing expenses.
+2. Display monthly charts and category-wise visual reports.
+3. Add budget limits and alerts when spending approaches the limit.

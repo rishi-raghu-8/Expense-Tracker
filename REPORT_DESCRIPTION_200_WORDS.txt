@@ -1,0 +1,11 @@
+Week 4 – Mini Project: Expense Tracker | Internship Task Description
+
+This report presents the mini project completed as part of Week 4 of my Python internship. The objective was to develop a simple Expense Tracker application that accepts expense details, organises spending information, calculates summaries and stores records in a CSV file so that the data can be loaded again in a later run.
+
+The application allows users to add an expense by entering its date, category and amount. It validates the date format, checks that the category is not empty and ensures that the amount is a valid positive number. Users can also view all saved expenses in a clear tabular format. A category summary groups the records and calculates the total amount spent in each category. The monthly summary asks the user to enter a month in YYYY-MM format and displays the total spending, the category with the highest spending and the average spending per calendar day.
+
+The project uses Python functions to separate the main operations, making the program easier to understand, test and maintain. The csv module is used to read and write expense records in expenses.csv. A set of 15 sample expenses for November 2026 is included to demonstrate the application's features and monthly calculations. With the CSV file kept in the same folder as the program, saved records are loaded when the application starts and written back whenever an expense is added or the application exits.
+
+The report includes the complete source code, sample output screenshots, sample CSV data and a Google Colab notebook. The project is also organised for uploading to GitHub.
+
+Through this project, I gained practical experience in file handling, CSV operations, functions, loops, input validation, data grouping and calculations. I also learned how to design a menu-driven application that solves a simple real-world problem. In the future, I would like to add edit and delete options, spending charts and budget alerts to make the application more useful.
